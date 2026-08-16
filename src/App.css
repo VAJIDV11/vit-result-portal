@@ -1,0 +1,1156 @@
+* {
+    box-sizing: border-box;
+}
+
+
+body {
+    margin: 0;
+    font-family:
+        Inter,
+        "Segoe UI",
+        Arial,
+        sans-serif;
+    background: #f4f7fb;
+    color: #172033;
+}
+
+
+/* =========================
+   MAIN APP
+========================= */
+
+.app {
+    min-height: 100vh;
+    background:
+        linear-gradient(
+            135deg,
+            #eef4ff 0%,
+            #f8f9fc 50%,
+            #eef8f5 100%
+        );
+}
+
+
+/* =========================
+   HEADER
+========================= */
+
+.header {
+    position: relative;
+    overflow: hidden;
+
+    text-align: center;
+
+    padding: 45px 20px;
+
+    color: white;
+
+    background:
+        linear-gradient(
+            135deg,
+            #172554,
+            #1e3a8a,
+            #2563eb
+        );
+
+    box-shadow:
+        0 10px 30px
+        rgba(30, 64, 175, 0.25);
+}
+
+
+.header::before {
+    content: "";
+
+    position: absolute;
+
+    width: 250px;
+    height: 250px;
+
+    border-radius: 50%;
+
+    background:
+        rgba(255, 255, 255, 0.08);
+
+    top: -100px;
+    right: 8%;
+}
+
+
+.header::after {
+    content: "";
+
+    position: absolute;
+
+    width: 180px;
+    height: 180px;
+
+    border-radius: 50%;
+
+    background:
+        rgba(255, 255, 255, 0.06);
+
+    bottom: -80px;
+    left: 8%;
+}
+
+
+.header h1 {
+    position: relative;
+    z-index: 2;
+
+    margin: 0;
+
+    font-size: 36px;
+    font-weight: 800;
+}
+
+
+.header p {
+    position: relative;
+    z-index: 2;
+
+    margin: 10px 0 0;
+
+    font-size: 16px;
+
+    opacity: 0.9;
+}
+
+
+/* =========================
+   MAIN CONTAINER
+========================= */
+
+.container {
+    width: 92%;
+    max-width: 1150px;
+
+    margin: 30px auto 60px;
+}
+
+
+/* =========================
+   TABS
+========================= */
+
+.page-tabs {
+    display: flex;
+
+    gap: 10px;
+
+    margin-bottom: 25px;
+
+    background: white;
+
+    padding: 8px;
+
+    border-radius: 14px;
+
+    box-shadow:
+        0 5px 20px
+        rgba(0, 0, 0, 0.06);
+}
+
+
+.active-tab,
+.tab {
+    padding: 12px 20px;
+
+    border-radius: 10px;
+
+    font-weight: 600;
+
+    cursor: default;
+}
+
+
+.active-tab {
+    color: white;
+
+    background:
+        linear-gradient(
+            135deg,
+            #2563eb,
+            #4f46e5
+        );
+
+    box-shadow:
+        0 5px 15px
+        rgba(37, 99, 235, 0.25);
+}
+
+
+.tab {
+    color: #64748b;
+}
+
+
+/* =========================
+   CARD
+========================= */
+
+.card {
+    background: rgba(255, 255, 255, 0.96);
+
+    padding: 28px;
+
+    margin-bottom: 25px;
+
+    border-radius: 18px;
+
+    border: 1px solid #e6eaf0;
+
+    box-shadow:
+        0 10px 30px
+        rgba(15, 23, 42, 0.07);
+}
+
+
+/* =========================
+   SECTION TITLE
+========================= */
+
+.section-title {
+    display: flex;
+
+    align-items: center;
+
+    gap: 15px;
+
+    margin-bottom: 25px;
+}
+
+
+.section-icon {
+    width: 48px;
+    height: 48px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 14px;
+
+    background:
+        #e8efff;
+
+    font-size: 23px;
+}
+
+
+.marks-icon {
+    background: #e8f8f1;
+}
+
+
+.result-icon {
+    background: #fff2df;
+}
+
+
+.section-title h2 {
+    margin: 0;
+
+    font-size: 21px;
+
+    color: #172033;
+}
+
+
+.section-title p {
+    margin: 4px 0 0;
+
+    color: #718096;
+
+    font-size: 14px;
+}
+
+
+/* =========================
+   STUDENT FORM
+========================= */
+
+.student-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, 1fr);
+
+    gap: 22px;
+}
+
+
+.form-group {
+    display: flex;
+
+    flex-direction: column;
+}
+
+
+.form-group label {
+    margin-bottom: 8px;
+
+    font-weight: 700;
+
+    color: #334155;
+}
+
+
+.form-group label span {
+    color: #ef4444;
+
+    margin-left: 4px;
+}
+
+
+.form-group input,
+.form-group select {
+    width: 100%;
+
+    padding: 13px 14px;
+
+    border: 1px solid #d6dce5;
+
+    border-radius: 10px;
+
+    outline: none;
+
+    background: #fafbfe;
+
+    color: #172033;
+
+    font-size: 15px;
+
+    transition:
+        0.2s ease;
+}
+
+
+.form-group input:focus,
+.form-group select:focus {
+    border-color: #3b82f6;
+
+    background: white;
+
+    box-shadow:
+        0 0 0 4px
+        rgba(59, 130, 246, 0.1);
+}
+
+
+.form-group small {
+    margin-top: 5px;
+
+    color: #94a3b8;
+
+    font-size: 12px;
+}
+
+
+/* =========================
+   MARK INFO BOXES
+========================= */
+
+.marks-info {
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, 1fr);
+
+    gap: 15px;
+
+    margin-bottom: 22px;
+}
+
+
+.info-box {
+    padding: 15px;
+
+    border-radius: 12px;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    border: 1px solid transparent;
+}
+
+
+.info-box strong {
+    font-size: 15px;
+}
+
+
+.info-box span {
+    font-size: 13px;
+}
+
+
+.mse-box {
+    background: #eef4ff;
+
+    color: #1d4ed8;
+
+    border-color: #dbeafe;
+}
+
+
+.ese-box {
+    background: #fff7e8;
+
+    color: #b45309;
+
+    border-color: #fde68a;
+}
+
+
+.total-box {
+    background: #ecfdf5;
+
+    color: #047857;
+
+    border-color: #bbf7d0;
+}
+
+
+/* =========================
+   TABLE
+========================= */
+
+.table-container {
+    overflow-x: auto;
+
+    border-radius: 12px;
+}
+
+
+table {
+    width: 100%;
+
+    border-collapse: collapse;
+
+    min-width: 750px;
+}
+
+
+th {
+    padding: 15px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #172554,
+            #1e40af
+        );
+
+    color: white;
+
+    text-align: center;
+
+    font-size: 14px;
+}
+
+
+th:first-child {
+    border-radius: 10px 0 0 0;
+}
+
+
+th:last-child {
+    border-radius: 0 10px 0 0;
+}
+
+
+td {
+    padding: 14px;
+
+    border-bottom:
+        1px solid #edf0f4;
+
+    text-align: center;
+
+    background: white;
+}
+
+
+tbody tr:hover td {
+    background: #f8faff;
+}
+
+
+.subject-name {
+    text-align: left;
+
+    font-weight: 600;
+
+    color: #334155;
+}
+
+
+.subject-code {
+    padding: 6px 9px;
+
+    border-radius: 7px;
+
+    background: #eef2ff;
+
+    color: #4338ca;
+
+    font-size: 12px;
+
+    font-weight: 700;
+}
+
+
+.number-badge {
+    width: 30px;
+    height: 30px;
+
+    margin: auto;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background: #eff6ff;
+
+    color: #2563eb;
+
+    font-weight: 700;
+}
+
+
+table input {
+    width: 85px;
+
+    padding: 9px;
+
+    text-align: center;
+
+    border:
+        1px solid #d5dce7;
+
+    border-radius: 8px;
+
+    outline: none;
+}
+
+
+table input:focus {
+    border-color: #2563eb;
+
+    box-shadow:
+        0 0 0 3px
+        rgba(37, 99, 235, 0.1);
+}
+
+
+.live-total {
+    display: inline-block;
+
+    min-width: 45px;
+
+    padding: 7px 10px;
+
+    border-radius: 8px;
+
+    background: #f0fdf4;
+
+    color: #15803d;
+
+    font-weight: 700;
+}
+
+
+th small {
+    display: block;
+
+    opacity: 0.75;
+
+    font-size: 10px;
+
+    font-weight: normal;
+}
+
+
+/* =========================
+   CALCULATE BUTTON
+========================= */
+
+.button-container {
+    text-align: center;
+
+    margin: 30px 0;
+}
+
+
+.calculate-btn {
+    border: none;
+
+    padding: 15px 32px;
+
+    border-radius: 11px;
+
+    color: white;
+
+    background:
+        linear-gradient(
+            135deg,
+            #2563eb,
+            #4f46e5
+        );
+
+    font-size: 16px;
+
+    font-weight: 700;
+
+    cursor: pointer;
+
+    box-shadow:
+        0 8px 20px
+        rgba(37, 99, 235, 0.25);
+
+    transition:
+        transform 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+
+.calculate-btn:hover {
+    transform:
+        translateY(-2px);
+
+    box-shadow:
+        0 12px 25px
+        rgba(37, 99, 235, 0.3);
+}
+
+
+/* =========================
+   RESULT HEADER
+========================= */
+
+.result-area {
+    margin-top: 35px;
+}
+
+
+.result-header {
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    margin-bottom: 20px;
+}
+
+
+.result-header h2 {
+    margin: 0;
+
+    color: #172033;
+
+    font-size: 28px;
+}
+
+
+.result-header p {
+    margin: 5px 0 0;
+
+    color: #64748b;
+}
+
+
+.print-btn {
+    border: none;
+
+    padding: 12px 20px;
+
+    border-radius: 10px;
+
+    background: #0f766e;
+
+    color: white;
+
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+
+
+.print-btn:hover {
+    background: #115e59;
+
+    transform:
+        translateY(-1px);
+}
+
+
+/* =========================
+   STUDENT RESULT INFO
+========================= */
+
+.student-result-info {
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, 1fr);
+
+    gap: 15px;
+
+    margin-bottom: 25px;
+}
+
+
+.student-result-info > div {
+    padding: 18px;
+
+    background: white;
+
+    border-radius: 12px;
+
+    border-left:
+        4px solid #3b82f6;
+
+    box-shadow:
+        0 5px 18px
+        rgba(15, 23, 42, 0.06);
+}
+
+
+.student-result-info span {
+    display: block;
+
+    color: #64748b;
+
+    font-size: 12px;
+
+    margin-bottom: 6px;
+}
+
+
+.student-result-info strong {
+    color: #172033;
+
+    font-size: 15px;
+}
+
+
+/* =========================
+   RESULT TABLE
+========================= */
+
+.result-table-card {
+    border-top:
+        4px solid #f59e0b;
+}
+
+
+.result-subject {
+    text-align: left;
+
+    font-weight: 600;
+}
+
+
+.grade-badge {
+    display: inline-block;
+
+    min-width: 45px;
+
+    padding: 7px 10px;
+
+    border-radius: 8px;
+
+    font-weight: 800;
+}
+
+
+.grade-O {
+    background: #dcfce7;
+    color: #15803d;
+}
+
+
+.grade-Aplus {
+    background: #dbeafe;
+    color: #1d4ed8;
+}
+
+
+.grade-A {
+    background: #e0e7ff;
+    color: #4338ca;
+}
+
+
+.grade-Bplus {
+    background: #fef3c7;
+    color: #b45309;
+}
+
+
+.grade-B {
+    background: #ffedd5;
+    color: #c2410c;
+}
+
+
+.grade-C {
+    background: #f1f5f9;
+    color: #475569;
+}
+
+
+.grade-F {
+    background: #fee2e2;
+    color: #b91c1c;
+}
+
+
+/* =========================
+   SUMMARY
+========================= */
+
+.summary-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, 1fr);
+
+    gap: 18px;
+
+    margin-top: 25px;
+}
+
+
+.summary-card {
+    padding: 22px;
+
+    border-radius: 15px;
+
+    background: white;
+
+    border: 1px solid #e6eaf0;
+
+    box-shadow:
+        0 8px 25px
+        rgba(15, 23, 42, 0.06);
+}
+
+
+.summary-icon {
+    font-size: 24px;
+
+    margin-bottom: 10px;
+}
+
+
+.summary-card span {
+    display: block;
+
+    color: #64748b;
+
+    font-size: 13px;
+
+    margin-bottom: 8px;
+}
+
+
+.summary-card strong {
+    font-size: 25px;
+}
+
+
+.summary-card strong small {
+    font-size: 15px;
+
+    color: #94a3b8;
+}
+
+
+.marks-summary {
+    border-top:
+        4px solid #2563eb;
+}
+
+
+.percentage-summary {
+    border-top:
+        4px solid #8b5cf6;
+}
+
+
+.sgpa-summary {
+    border-top:
+        4px solid #f59e0b;
+}
+
+
+.pass-summary {
+    border-top:
+        4px solid #10b981;
+}
+
+
+.fail-summary {
+    border-top:
+        4px solid #ef4444;
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 900px) {
+
+    .student-result-info {
+        grid-template-columns:
+            repeat(2, 1fr);
+    }
+
+    .summary-grid {
+        grid-template-columns:
+            repeat(2, 1fr);
+    }
+
+}
+
+
+@media (max-width: 768px) {
+
+    .container {
+        width: 95%;
+    }
+
+
+    .student-grid {
+        grid-template-columns: 1fr;
+    }
+
+
+    .marks-info {
+        grid-template-columns: 1fr;
+    }
+
+
+    .header {
+        padding: 35px 15px;
+    }
+
+
+    .header h1 {
+        font-size: 27px;
+    }
+
+
+    .result-header {
+        align-items: flex-start;
+
+        gap: 15px;
+
+        flex-direction: column;
+    }
+
+
+    .print-btn {
+        width: 100%;
+    }
+
+}
+
+
+@media (max-width: 550px) {
+
+    .page-tabs {
+        overflow-x: auto;
+    }
+
+
+    .active-tab,
+    .tab {
+        white-space: nowrap;
+
+        font-size: 13px;
+
+        padding: 10px 14px;
+    }
+
+
+    .card {
+        padding: 18px;
+    }
+
+
+    .student-result-info {
+        grid-template-columns: 1fr;
+    }
+
+
+    .summary-grid {
+        grid-template-columns: 1fr;
+    }
+
+
+    .section-title {
+        align-items: flex-start;
+    }
+
+
+    .section-icon {
+        flex-shrink: 0;
+    }
+
+}
+
+
+/* =========================
+   PRINT STYLES
+========================= */
+
+@media print {
+
+    body {
+        background: white;
+    }
+
+
+    .app {
+        background: white;
+    }
+
+
+    .header {
+        background: white;
+
+        color: black;
+
+        box-shadow: none;
+
+        padding: 20px;
+    }
+
+
+    .header::before,
+    .header::after {
+        display: none;
+    }
+
+
+    .page-tabs,
+    .student-card,
+    .marks-card,
+    .button-container,
+    .print-btn {
+        display: none !important;
+    }
+
+
+    .container {
+        width: 100%;
+
+        max-width: none;
+
+        margin: 0;
+
+        padding: 0 20px;
+    }
+
+
+    .result-area {
+        margin: 0;
+    }
+
+
+    .result-header {
+        border-bottom:
+            2px solid #222;
+
+        padding-bottom: 12px;
+    }
+
+
+    .result-header h2 {
+        font-size: 25px;
+    }
+
+
+    .student-result-info {
+        grid-template-columns:
+            repeat(4, 1fr);
+
+        box-shadow: none;
+    }
+
+
+    .student-result-info > div {
+        box-shadow: none;
+
+        border:
+            1px solid #ddd;
+
+        border-left:
+            3px solid #333;
+    }
+
+
+    .card {
+        box-shadow: none;
+
+        border:
+            1px solid #ddd;
+    }
+
+
+    .summary-grid {
+        grid-template-columns:
+            repeat(4, 1fr);
+    }
+
+
+    .summary-card {
+        box-shadow: none;
+
+        border:
+            1px solid #ddd;
+    }
+
+
+    table {
+        min-width: 0;
+    }
+
+
+    th {
+        background: #eee !important;
+
+        color: #111 !important;
+
+        border:
+            1px solid #ccc;
+    }
+
+
+    td {
+        border:
+            1px solid #ddd;
+    }
+
+
+    .result-table-card {
+        border-top:
+            3px solid #222;
+    }
+
+}
